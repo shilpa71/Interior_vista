@@ -1,0 +1,121 @@
+/* Base section - allow fluid resizing (no fixed height) */
+.season-sale-section {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 420px;         /* flexible minimum height */
+  border-radius: 20px;
+  background: #ffe6d0;
+  display: block;            /* let Bootstrap grid control layout */
+  padding: 40px 20px;
+  box-sizing: border-box;
+  overflow: visible;         /* allow content to expand on small screens */
+}
+
+/* Text */
+.sale-subtitle {
+  font-family: "Urbanist", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #aab0bc;
+  margin-bottom: 8px;
+}
+
+.sale-title {
+  font-family: "Urbanist", sans-serif;
+  font-weight: 600;
+  font-size: 42px;
+  line-height: 1.15;
+  margin: 6px 0 12px 0;
+  color: #1f1f1f;
+}
+
+.sale-description {
+  font-family: "Urbanist", sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.5;
+  color: #444;
+  max-width: 480px;
+}
+
+/* Image */
+.sale-img {
+  width: 100%;
+  max-width: 898px;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* Tablet (≤768px) */
+@media (max-width: 768px) {
+  .season-sale-section {
+    padding: 30px 16px;
+  }
+  .sale-title {
+    font-size: 32px;
+    line-height: 1.15;
+  }
+  .sale-description {
+    font-size: 18px;
+    max-width: 420px;
+  }
+  /* ensure image doesn't overflow */
+  .sale-img {
+    max-height: 360px;
+    object-fit: contain;
+    margin-top: 18px;
+  }
+}
+
+/* Mobile L/M (≤425px) */
+@media (max-width: 425px) {
+  .season-sale-section {
+    padding: 22px 12px;
+  }
+  .sale-title {
+    font-size: 26px;
+  }
+  .sale-description {
+    font-size: 16px;
+    max-width: 320px;
+  }
+  .sale-subtitle {
+    font-size: 13px;
+  }
+  .sale-img {
+    max-height: 320px;
+  }
+}
+
+/* Mobile S (≤320px) */
+@media (max-width: 320px) {
+  .season-sale-section {
+    padding: 16px 10px;
+  }
+  .sale-title {
+    font-size: 22px;
+  }
+  .sale-description {
+    font-size: 14px;
+    max-width: 280px;
+  }
+  .sale-subtitle {
+    font-size: 12px;
+  }
+  .sale-img {
+    max-height: 260px;
+  }
+}
+
+/* ---- SAFE OVERRIDES if other CSS is interfering ----
+   If some global CSS elsewhere still forces fixed height/width,
+   these rules will override them. Remove !important after testing.
+*/
+.season-sale-section {
+  height: auto !important;
+  max-width: 100% !important;
+}

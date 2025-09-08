@@ -1,0 +1,76 @@
+/* Section background */
+.whatwedo-section {
+  background: #f7f7f7;
+  padding: 120px 0;
+  font-family: "Exo", sans-serif;
+}
+
+/* Image */
+.whatwedo-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* Content wrapper */
+.whatwedo-content {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+/* Headings */
+.whatwedo-title {
+  font-family: "Exo", sans-serif;
+  font-weight: 800;
+  font-size: 35px;
+  line-height: 45.5px;
+  color: #1f1f1f;
+  margin-bottom: 20px;
+}
+
+/* Description */
+.whatwedo-description {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  color: #1c1d20;
+  margin-bottom: 25px;
+}
+
+/* List */
+.whatwedo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.whatwedo-list li {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #1c1d20;
+  margin-bottom: 12px;
+}
+
+.list-icon {
+  width: 17px;
+  height: 12px;
+  margin-right: 10px;
+}
+
+/* Button */
+.explore-btn {
+  background-color: #FFE6D0; /* button background */
+  color: #848385;           /* text color */
+  font-family: 'Exo', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  text-transform: uppercase;
+  border-radius: 4px;
+  padding: 14px 28px;
+  border: none;
+}
+
+.explore-btn:hover {
+  background: #e5a95f;
+}

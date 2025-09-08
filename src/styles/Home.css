@@ -1,0 +1,36 @@
+.homepage {
+  height: 100vh; /* Full screen */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center; /* vertically align */
+  position: relative;
+}
+
+/* Force the content card to sit higher like the reference */
+.content-box {
+  background-color: #fdf1e6;
+  max-width: 500px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  margin-top: -100px; /* move upward */
+}
+
+/* Heading */
+.content-box h1 {
+  color: #444;
+  line-height: 1.2;
+}
+
+/* Button styling */
+.book-btn {
+  background-color: #fce5d0;
+  color: #000;
+  border: none;
+}
+
+.book-btn:hover {
+  background-color: #e6cbb6;
+}
+
