@@ -1,32 +1,29 @@
 import React from "react";
 import "../../styles/BrowseRange.css";
-
 import diningImg from "../../assets/Home-image/Mask Group (3).svg";
 import livingImg from "../../assets/Home-image/Image-living room (1).svg";
 import bedroomImg from "../../assets/Home-image/Mask Group (4).svg";
 
 const BrowseRange: React.FC = () => {
   return (
-    <section className="browse-range-frame container text-center">
-      {/* Heading */}
-      <h2 className="browse-heading">Browse The Range</h2>
-      <p className="browse-subtext">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-      </p>
+    <section className="browse-range-section">
+      <div className="browse-header">
+        <h2>Browse The Range</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
 
-      {/* Image Cards */}
-      <div className="browse-row">
+      <div className="browse-cards">
         <div className="browse-card">
-          <img src={diningImg} alt="Dining" className="browse-img" />
-          <h5 className="browse-title">Dining</h5>
+          <img src={diningImg} alt="Dining" />
+          <h3>Dining</h3>
         </div>
         <div className="browse-card">
-          <img src={livingImg} alt="Living" className="browse-img" />
-          <h5 className="browse-title">Living</h5>
+          <img src={livingImg} alt="Living" />
+          <h3>Living</h3>
         </div>
         <div className="browse-card">
-          <img src={bedroomImg} alt="Bedroom" className="browse-img" />
-          <h5 className="browse-title">Bedroom</h5>
+          <img src={bedroomImg} alt="Bedroom" />
+          <h3>Bedroom</h3>
         </div>
       </div>
     </section>

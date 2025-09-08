@@ -1,63 +1,86 @@
-/* Whole frame */
-.browse-range-frame {
-  width: 1183px;
-  height: 685px;
-  margin: 0 auto;
-  padding: 40px 0;
-  text-align: center;
-}
-
-/* Heading */
-.browse-heading {
-  font-family: "Poppins", sans-serif;
-  font-weight: 700;
-  font-size: 32px;
-  line-height: 100%;
-  letter-spacing: 0;
-  margin-bottom: 12px;
-  color: #333333;
-}
-
-/* Subtext */
-.browse-subtext {
-  font-family: "Poppins", sans-serif;
-  font-weight: 400;
-  font-size: 20px;
-  line-height: 100%;
-  color: #666666;
-  margin-bottom: 48px;
-}
-
-/* Row of cards */
-.browse-row {
-  display: flex;
-  justify-content: center;
-  gap: 40px;
-}
-
-/* Individual card */
-.browse-card {
-  width: 381px;
-  height: 480px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-/* Image */
-.browse-img {
+.browse-range-section {
   width: 100%;
-  height: 440px;
-  object-fit: cover;
-  border-radius: 12px;
+  text-align: center;
+  padding: 40px 20px;
 }
 
-/* Titles under image */
-.browse-title {
-  font-family: "Poppins", sans-serif;
+.browse-header h2 {
+  font-size: 28px;
   font-weight: 600;
-  font-size: 24px;
-  line-height: 100%;
-  margin-top: 12px;
-  color: #333333;
+  margin-bottom: 10px;
+}
+
+.browse-header p {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.browse-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
+
+.browse-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+  max-width: 320px;
+}
+
+.browse-card:hover {
+  transform: translateY(-8px) scale(1.02); /* slight lift + zoom */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* soft shadow */
+}
+
+.browse-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+
+.browse-card:hover img {
+  transform: scale(1.05);
+}
+
+.browse-card h3 {
+  margin: 12px 0;
+  font-size: 18px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.browse-card:hover h3 {
+  color: #ff6b35; /* highlight color */
+}
+
+/* Tablet responsiveness */
+@media (max-width: 768px) {
+  .browse-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 425px) {
+  .browse-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .browse-header h2 {
+    font-size: 22px;
+  }
+
+  .browse-header p {
+    font-size: 14px;
+  }
 }
